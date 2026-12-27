@@ -1,4 +1,4 @@
-# fake-vs-real
+# mock-vs-real-api-check
 
 Is the fake in your tests kinder than the real thing? Ask both the same questions and compare the answers.
 
